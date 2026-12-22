@@ -46,14 +46,15 @@
 
 ## 🚀 Projects
 
-| Project &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; | Description &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; | Role / Note &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |
-| :---------------------------------------------------------------------------- | :---------------------------------------------------------------------------- | :---------------------------------- |
-| 🍁 **[풀스온](https://github.com/LikeLion-at-DGU/2026_fall_festival_back)** | 2026 동국대 가을 대동제 축제 사이트 | 멋사&nbsp;축제&nbsp;사이트&nbsp;TF팀&nbsp;BE |
-| 📍 **[모하지](https://github.com/myangsyu/mohaji)** | 중간 약속 지역 및 장소 추천 서비스 | 1인 개발 |
-| ⏰ **[틈틈](https://github.com/LikeLion-at-DGU/2026-hackathon-TeumTeum-BE)** | 멋쟁이사자처럼 14기 중앙해커톤 프로젝트 | Team 동크크 BE |
-| 🔮 **[사주 얀](https://github.com/myangsyu/saju-me)** | AI 사주풀이 서비스 | 1인 개발 |
-| 🐸 **[WE, SIDE!](https://github.com/LikeLion-at-DGU/2026-simba-3team-wigul)** | 멋쟁이사자처럼 14기 심바톤 프로젝트 | Team 와굴와굴 BE (3위&nbsp;🥉) |
-| 🏠 **방문 유형 식별 기반 스마트 도어벨 시스템** | 2025학년도 2학기 어드벤처디자인 프로젝트 | Team A+ble |
+| Project | Description | Role / Note |
+| :--- | :--- | :--- |
+| 🪑 **[제자리](https://github.com/2026-Line4Thon/Jejari-BE)** (Jejari) | 멋쟁이사자처럼 14기 4호선톤 프로젝트 | Team 제자리 BE |
+| 🍁 **[풀스온](https://github.com/LikeLion-at-DGU/2026_fall_festival_back)** (Pulse On) | 2026 동국대 가을 대동제 축제 사이트 | 멋사&nbsp;축제&nbsp;사이트&nbsp;TF팀&nbsp;BE |
+| 📍 **[모하지](https://github.com/myangsyu/mohaji)** (Mohaji) | 중간 약속 지역 및 장소 추천 서비스 | 1인 개발 |
+| ⏰ **[틈틈](https://github.com/LikeLion-at-DGU/2026-hackathon-TeumTeum-BE)** (TeumTeum) | 멋쟁이사자처럼 14기 중앙해커톤 프로젝트 | Team 동크크 BE |
+| 🔮 **[사주 얀](https://github.com/myangsyu/saju-me)** (Saju Yawn) | AI 사주풀이 서비스 | 1인 개발 |
+| 🐸 **[WE, SIDE!](https://github.com/LikeLion-at-DGU/2026-simba-3team-wigul)** | 멋쟁이사자처럼 14기 심바톤 프로젝트 | Team&nbsp;와굴와굴&nbsp;BE&nbsp;(3위&nbsp;🥉) |
+| 🏠&nbsp;**방문&nbsp;유형&nbsp;식별&nbsp;기반&nbsp;스마트&nbsp;도어벨&nbsp;시스템** | 2025학년도&nbsp;2학기&nbsp;어드벤처디자인&nbsp;프로젝트 | Team A+ble |
 | 🚀 *More Projects Coming Soon...* | 꾸준히 추가 예정입니다! | |
 ---
 
